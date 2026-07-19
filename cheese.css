@@ -1,4 +1,10 @@
+/* Deployed page: https://cosmic-pothos-0ab33f.netlify.app/cheese.html */
 
+/* Using @import here to demonstrate CSS file inclusion. In production a
+   <link> tag in the HTML <head> is preferred instead, since the browser
+   can discover and fetch it in parallel with other resources; @import
+   is only discovered after the importing stylesheet has downloaded and
+   parsed, which delays rendering. */
 @import url("variables.css");
  
 * {
